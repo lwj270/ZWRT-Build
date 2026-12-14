@@ -1,4 +1,4 @@
-name: Build Firmware
+name: Build Firmware cache
 
 on:
   # 定时自动编译：每天两次（北京时间 09:07 / 21:07）
