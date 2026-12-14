@@ -658,7 +658,7 @@ jobs:
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       KEEP_ART: '3'
-      KEEP_REL: '3'
+      KEEP_REL: '10'
       # dl 只是加速用，留最近 1 份即可；每份 1~2G，留多了会顶到 10G 仓库缓存上限
       KEEP_CACHE: '1'
       DEVICES: ${{ needs.prepare.outputs.devices }}
